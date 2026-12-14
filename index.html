@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arun Raut | Property Dealer &amp; Real Estate Consultant — Sausar</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. TOP DIGITAL VISITING CARD -->
+    <header class="visiting-card">
+        <div class="card-top">
+            <div class="profile-info">
+                <div class="monogram">AR</div>
+                <div>
+                    <span class="city-badge"><i class="fa-solid fa-location-dot"></i> Sausar &amp; Aas-paas ke Kshetra</span>
+                    <h1>Arun Raut</h1>
+                    <p class="subtitle">Property Dealer &amp; Real Estate Consultant</p>
+                </div>
+            </div>
+            <button type="button" id="share-btn" class="share-btn">
+                <i class="fa-solid fa-share-nodes"></i> Share
+            </button>
+        </div>
+
+        <div class="trust-pills">
+            <span><i class="fa-solid fa-seedling"></i> Khet • Plot • Ghar</span>
+            <span><i class="fa-solid fa-handshake"></i> Direct &amp; Verified Deals</span>
+            <span><i class="fa-solid fa-shield-halved"></i> Sausar Local Expert</span>
+        </div>
+
+        <div class="card-actions">
+            <a href="tel:+917999405223" class="btn-call">
+                <i class="fa-solid fa-phone"></i> Call Now
+            </a>
+            <a href="https://wa.me/917999405223" target="_blank" class="btn-wa">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Karein
+            </a>
+        </div>
+        <p class="phone-note">Direct Mobile &amp; WhatsApp: <strong>+91 79994 05223</strong></p>
+    </header>
+
+    <!-- 2. MAIN FORMS CARD (TAB TOGGLE + BUYER & SELLER FORMS) -->
+    <main class="form-container">
+        <!-- Tab Switcher Buttons -->
+        <div class="tabs">
+            <button type="button" id="tab-buyer" class="tab-btn active">
+                <i class="fa-solid fa-magnifying-glass-location"></i> Mujhe Property Chahiye
+            </button>
+            <button type="button" id="tab-seller" class="tab-btn">
+                <i class="fa-solid fa-tag"></i> Mujhe Property Bechni Hai
+            </button>
+        </div>
+
+        <!-- PANEL A: BUYER FORM -->
+        <section id="panel-buyer" class="form-panel">
+            <span class="role-badge buyer-badge">Kharidar (Buyer) Form</span>
+            <h2>Apni Pasand ki Property Batayein</h2>
+            <p class="form-desc">Neeche apni requirement bharein — Arun Raut ji aapki details dekhkar khud call karenge.</p>
+
+            <form id="buyer-form">
+                <label class="field-label">1. Kya Chahiye? (Select Karein) *</label>
+                <div class="category-grid">
+                    <label class="cat-card">
+                        <input type="radio" name="buyer-type" value="Khet" checked>
+                        <div class="cat-box">
+                            <i class="fa-solid fa-wheat-awn cat-icon"></i>
+                            <strong>Khet</strong>
+                            <span>Krishi Bhoomi</span>
+                        </div>
+                    </label>
+                    <label class="cat-card">
+                        <input type="radio" name="buyer-type" value="Plot">
+                        <div class="cat-box">
+                            <i class="fa-solid fa-vector-square cat-icon"></i>
+                            <strong>Plot</strong>
+                            <span>Khali Plot</span>
+                        </div>
+                    </label>
+                    <label class="cat-card">
+                        <input type="radio" name="buyer-type" value="Ghar">
+                        <div class="cat-box">
+                            <i class="fa-solid fa-house-chimney cat-icon"></i>
+                            <strong>Ghar</strong>
+                            <span>Makan / House</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="row-2">
+                    <div class="field-group">
+                        <label for="buyer-name" class="field-label">2. Aapka Naam *</label>
+                        <input type="text" id="buyer-name" placeholder="Jaise: Rajesh Verma" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="buyer-phone" class="field-label">3. Mobile / WhatsApp No. *</label>
+                        <input type="tel" id="buyer-phone" maxlength="10" placeholder="10 digit mobile number" required>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="buyer-location" class="field-label">4. Kis Area / Gaon mein chahiye? *</label>
+                    <input type="text" id="buyer-location" placeholder="Jaise: Sausar Main Road, Civil Lines..." required>
+                </div>
+
+                <div class="row-2">
+                    <div class="field-group">
+                        <label for="buyer-size" class="field-label">5. Kitni Jagah / Size chahiye?</label>
+                        <div class="size-input-group">
+                            <input type="text" id="buyer-size" placeholder="e.g. 2.5">
+                            <select id="buyer-unit">
+                                <option value="Acre">Acre</option>
+                                <option value="Bigha">Bigha</option>
+                                <option value="Hectare">Hectare</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="buyer-budget" class="field-label">6. Aapka Budget *</label>
+                        <input type="text" id="buyer-budget" placeholder="Jaise: ₹15 Lakh" required>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="buyer-notes" class="field-label">7. Koi Khaas Requirement (Optional)</label>
+                    <textarea id="buyer-notes" rows="2" placeholder="Jaise: Road touch chahiye, Corner plot, Borewell ho..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Requirement WhatsApp Par Bhejein
+                </button>
+            </form>
+        </section>
+
+        <!-- PANEL B: SELLER FORM -->
+        <section id="panel-seller" class="form-panel hidden">
+            <span class="role-badge seller-badge">Vikreta (Seller) Form</span>
+            <h2>Apni Property ki Details Bhejein</h2>
+            <p class="form-desc">Aapki property ki jankari public nahi hogi — sirf Arun Raut ji ke paas jayegi.</p>
+
+            <form id="seller-form">
+                <label class="field-label">1. Kya Bechna Hai? (Select Karein) *</label>
+                <div class="category-grid">
+                    <label class="cat-card">
+                        <input type="radio" name="seller-type" value="Khet" checked>
+                        <div class="cat-box">
+                            <i class="fa-solid fa-wheat-awn cat-icon"></i>
+                            <strong>Khet</strong>
+                            <span>Krishi Bhoomi</span>
+                        </div>
+                    </label>
+                    <label class="cat-card">
+                        <input type="radio" name="seller-type" value="Plot">
+                        <div class="cat-box">
+                            <i class="fa-solid fa-vector-square cat-icon"></i>
+                            <strong>Plot</strong>
+                            <span>Khali Plot</span>
+                        </div>
+                    </label>
+                    <label class="cat-card">
+                        <input type="radio" name="seller-type" value="Ghar">
+                        <div class="cat-box">
+                            <i class="fa-solid fa-house-chimney cat-icon"></i>
+                            <strong>Ghar</strong>
+                            <span>Makan / House</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="row-2">
+                    <div class="field-group">
+                        <label for="seller-name" class="field-label">2. Aapka Naam *</label>
+                        <input type="text" id="seller-name" placeholder="Jaise: Suresh Patil" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="seller-phone" class="field-label">3. Mobile / WhatsApp No. *</label>
+                        <input type="tel" id="seller-phone" maxlength="10" placeholder="10 digit mobile number" required>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="seller-location" class="field-label">4. Property Kahan Hai? (Gaon / Colony) *</label>
+                    <input type="text" id="seller-location" placeholder="Jaise: Pandhurna Road Sausar..." required>
+                </div>
+
+                <div class="row-2">
+                    <div class="field-group">
+                        <label for="seller-size" class="field-label">5. Kul Size / Area *</label>
+                        <div class="size-input-group">
+                            <input type="text" id="seller-size" placeholder="e.g. 3.0" required>
+                            <select id="seller-unit">
+                                <option value="Acre">Acre</option>
+                                <option value="Bigha">Bigha</option>
+                                <option value="Hectare">Hectare</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label for="seller-price" class="field-label">6. Expected Price *</label>
+                        <input type="text" id="seller-price" placeholder="Jaise: ₹20 Lakh total" required>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="seller-notes" class="field-label">7. Property ki Khaas Baat (Optional)</label>
+                    <textarea id="seller-notes" rows="2" placeholder="Jaise: Registry clear hai, Highway touch, Borewell hai..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Property Details WhatsApp Par Bhejein
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Privacy Note -->
+    <div class="privacy-note">
+        <i class="fa-solid fa-lock"></i>
+        <span><strong>100% Privacy:</strong> Yahan koi property public nahi dikhayi jati. Aapki details seedha Arun Raut ji ke WhatsApp par jati hain.</span>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Arun Raut — Property Dealer</strong></p>
+        <p>Sausar, Dist. Pandhurna / Chhindwara (Madhya Pradesh)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
